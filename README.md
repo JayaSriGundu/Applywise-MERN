@@ -75,15 +75,15 @@ Run `npm test --prefix server` for the backend validation tests and `npm run bui
 
 ### 1. MongoDB validation review
 - Code0 explained the Mongoose schema and suggested rejecting future application dates.
-- Outcome: A validator and test were proposed. Implementation and independent verification are unconfirmed.
+- Source review: dateApplied is required and typed as Date, with no future-date rule. The proposal remains unimplemented.
 
 ### 2. API error handling review
 - Code0 suggested a consistent HTTP 400 response for malformed application IDs.
-- Outcome: A route change and test were proposed. Implementation and independent verification are unconfirmed.
+- Source review: update and delete routes pass the ID to Mongoose. A separate invalid-ID response remains a proposal.
 
 ### 3. Keyboard accessibility review
 - Code0 suggested a visible focus outline for keyboard navigation.
-- Outcome: A CSS change was proposed. Implementation and independent verification are unconfirmed.
+- Source review: form fields have focus styling; no :focus-visible rule was found. The proposed keyboard styling remains unimplemented.
 
 ### 4. Notes validation test
 - Code0 suggested testing the 1,000-character notes limit and added a test for 1,001 characters.
