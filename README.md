@@ -53,6 +53,10 @@ Applywise is a small job application tracker for keeping company, role, applicat
 
 To create a production frontend bundle, run `npm run build --prefix client`.
 
+## Testing
+
+Run `npm test --prefix server` for the backend validation tests and `npm run build --prefix client` to check the frontend production build.
+
 ## Main API routes
 
 | Method | Route | Purpose |
@@ -65,7 +69,7 @@ To create a production frontend bundle, run `npm run build --prefix client`.
 
 ## Screenshots or demo
 
-Add a screenshot or short demo recording here before submitting the public repository.
+![Applywise dashboard showing a job application](docs/dashboard.png)
 
 ## Code0 development notes
 

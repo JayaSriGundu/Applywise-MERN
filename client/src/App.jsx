@@ -33,7 +33,7 @@ async function request(path, options) {
 }
 
 function formatDate(value) {
-  return new Date(`${value}T00:00:00`).toLocaleDateString(undefined, {
+  return new Date(`${String(value).slice(0, 10)}T00:00:00`).toLocaleDateString(undefined, {
     month: "short",
     day: "numeric",
     year: "numeric",
