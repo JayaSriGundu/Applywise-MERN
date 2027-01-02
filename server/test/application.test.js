@@ -48,3 +48,17 @@ test("application rejects non-HTTP job listing URLs", async () => {
     return true;
   });
 });
+
+test("application rejects notes longer than 1000 characters", async () => {
+  const application = new Application({
+    company: "Northstar Labs",
+    role: "Engineer",
+    dateApplied: "2026-12-31",
+    notes: "a".repeat(1001),
+  });
+
+  await assert.rejects(application.validate(), (error) => {
+    assert.match(error.errors.notes.message, /1000/);
+    return true;
+  });
+});

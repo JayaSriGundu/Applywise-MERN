@@ -73,13 +73,22 @@ Run `npm test --prefix server` for the backend validation tests and `npm run bui
 
 ## Code0 development notes
 
-The assessment asks for 3–5 accurate examples of Code0 usage. Record the tasks actually completed with Code0 and what you independently checked; do not claim tool usage that did not occur.
+### 1. MongoDB validation review
+- Code0 explained the Mongoose schema and suggested rejecting future application dates.
+- Outcome: A validator and test were proposed. Implementation and independent verification are unconfirmed.
 
-| Development activity | How Code0 helped | Independent verification and outcome |
-| --- | --- | --- |
-| Replace with an activity actually completed using Code0 |  |  |
-| Replace with an activity actually completed using Code0 |  |  |
-| Replace with an activity actually completed using Code0 |  |  |
+### 2. API error handling review
+- Code0 suggested a consistent HTTP 400 response for malformed application IDs.
+- Outcome: A route change and test were proposed. Implementation and independent verification are unconfirmed.
+
+### 3. Keyboard accessibility review
+- Code0 suggested a visible focus outline for keyboard navigation.
+- Outcome: A CSS change was proposed. Implementation and independent verification are unconfirmed.
+
+### 4. Notes validation test
+- Code0 suggested testing the 1,000-character notes limit and added a test for 1,001 characters.
+- Independent verification: I ran npm test --prefix server.
+- Result: 5 tests passed, 0 failures.
 
 ## Known limitations
 
